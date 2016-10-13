@@ -4,7 +4,7 @@ The management company for Warframe, Digital Extremes, has updated the game to i
 
 # How to run program:
 
-0)Prerequisites:
+0) Prerequisites:
 
      0.a) Repository is downloaded
 
