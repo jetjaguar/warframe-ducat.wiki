@@ -5,8 +5,10 @@ The management company for Warframe, Digital Extremes, has updated the game to i
 # How to run program:
 
 0)Prerequisites:
-     a) Repository is downloaded
-     b) Web Browser is installed
+
+     0.a) Repository is downloaded
+
+     0.b) Web Browser is installed
 
 1) Run 'step1.bat' program from directory. This scrapes the Warframe wiki page for the most current values and configurations of all rewards and generates a .js file
 
